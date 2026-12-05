@@ -4,7 +4,7 @@
   "description": "For pushing the folder . I have created this.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node tests/module4-commerce.test.js",
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "seed": "node src/db/seed.js"
